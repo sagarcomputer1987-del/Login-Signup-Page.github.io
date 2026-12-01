@@ -1,0 +1,37 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#050716"><meta name="color-scheme" content="dark">
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"><title>Sign in – Nexora</title></head>
+<body><canvas id="particles" aria-hidden="true"></canvas><div class="orbs" aria-hidden="true"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span></div>
+<header class="topbar">
+  <a class="logo" href="index.html" aria-label="Nexora home"><span class="logo-mark"><i data-lucide="shield-check"></i></span>Nexora</a>
+  <button class="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav"><span class="ic-open"><i data-lucide="menu"></i></span><span class="ic-close"><i data-lucide="x"></i></span></button>
+  <nav id="nav" class="nav" aria-label="Main">
+    <a href="index.html">Home</a><a href="login.html" aria-current="page">Sign in</a><a class="btn btn-primary btn-sm" href="signup.html">Get started</a>
+  </nav>
+</header>
+<main class="auth-wrap">
+<section class="brand-panel" aria-label="Why Nexora"><h1>Secure access to everything <em>you build.</em></h1><p>One account for your workspace, your team and your data, protected by modern authentication.</p>
+<ul class="perks"><li><span class="pi"><i data-lucide="lock-keyhole"></i></span><div><strong>Encrypted by default</strong><span>Passwords are hashed on the server, never stored in plain text.</span></div></li>
+<li><span class="pi"><i data-lucide="zap"></i></span><div><strong>Sign in in seconds</strong><span>Use email or continue with Google or Apple.</span></div></li>
+<li><span class="pi"><i data-lucide="users"></i></span><div><strong>Built for teams</strong><span>Invite colleagues and manage access from one place.</span></div></li></ul></section>
+<section class="card" aria-labelledby="t">
+  <div class="switch stagger" style="--i:0" data-active="login"><a href="login.html" data-target="login" aria-current="page">Sign in</a><a href="signup.html" data-target="signup">Create account</a></div>
+  <h2 id="t" class="stagger" style="--i:1">Welcome back</h2><p class="sub stagger" style="--i:2">Sign in to continue to your workspace.</p>
+  <div class="alert" id="formAlert" role="alert" hidden></div>
+  <form id="loginForm" novalidate>
+    <div class="field stagger" style="--i:3"><label for="email">Email address</label>
+      <div class="control"><i data-lucide="mail"></i><input id="email" name="email" type="email" autocomplete="email" inputmode="email" data-rule="email" placeholder="you@company.com" aria-describedby="email-err" required></div>
+      <p class="field-error" id="email-err" aria-live="polite"></p></div>
+    <div class="field stagger" style="--i:4"><label for="password">Password</label>
+  <div class="control has-toggle"><i data-lucide="lock"></i><input id="password" name="password" type="password" autocomplete="current-password" data-rule="loginPassword" placeholder="Enter your password" aria-describedby="password-err" required>
+    <button class="toggle-pw" type="button" aria-label="Show password" aria-pressed="false" data-toggle-password="password"><span class="eye"><i data-lucide="eye"></i></span><span class="eye-off"><i data-lucide="eye-off"></i></span></button></div>
+  <p class="field-error" id="password-err" aria-live="polite"></p></div>
+    <div class="row stagger" style="--i:5"><label class="check"><input type="checkbox" name="remember"><span class="box"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5"/></svg></span> Remember me</label><a class="link" href="forgot-password.html">Forgot password?</a></div>
+    <button class="btn btn-primary stagger" style="--i:6;width:100%" type="submit"><span class="btn-label">Sign in</span><span class="spinner" aria-hidden="true"></span></button>
+  </form>
+  <div class="stagger" style="--i:7"><div class="divider">or continue with</div><div class="social"><button class="btn btn-ghost" type="button" data-oauth="google"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#EA4335" d="M12 10.2v3.9h5.5c-.2 1.4-1.7 4.1-5.5 4.1-3.3 0-6-2.7-6-6.1s2.7-6.1 6-6.1c1.9 0 3.1.8 3.8 1.5l2.6-2.5C16.7 3.5 14.6 2.5 12 2.5 6.8 2.5 2.6 6.7 2.6 12s4.2 9.5 9.4 9.5c5.4 0 9-3.8 9-9.2 0-.6-.1-1.1-.2-1.6z"/></svg> Google</button><button class="btn btn-ghost" type="button" data-oauth="apple"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M16.4 12.6c0-2.5 2-3.6 2.1-3.7-1.2-1.7-3-1.9-3.6-2-1.5-.2-3 .9-3.8.9s-2-.9-3.3-.8c-1.7 0-3.3 1-4.1 2.5-1.8 3.1-.5 7.6 1.3 10.1.8 1.2 1.8 2.6 3.1 2.5 1.2 0 1.7-.8 3.2-.8s1.9.8 3.2.8c1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.4-2.8-.1 0-2.5-1-2.5-3.3zM14 5.3c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.1-.6 2.8-1.5z"/></svg> Apple</button></div><p class="foot-text">New to Nexora? <a class="link" href="signup.html">Create an account</a></p></div>
+</section></main>
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+<script src="js/validation.js"></script><script src="js/auth.js"></script><script src="js/main.js"></script></body></html>
